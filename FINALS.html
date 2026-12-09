@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth scroll-pt-20 motion-reduce:scroll-auto" style="--accent:#ffd23f">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Frenthel's | Portfolio</title>
+  <meta name="description" content="Personal portfolio of Your Name, an IT student.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Bricolage Grotesque"', 'sans-serif'],
+            body: ['Figtree', 'system-ui', 'sans-serif']
+          },
+          colors: {
+            ink: '#14143a',
+            paper: '#f3f6ff',
+            night: '#0e0e2a',
+            plum: '#1c1c4d',
+            accent: 'var(--accent, #ffd23f)',
+            pop: '#ff6b9d',
+            mint: '#3ddbb0',
+            sky: '#4d8bff'
+          },
+          keyframes: {
+            wiggle: {
+              '25%': { transform: 'rotate(-6deg)' },
+              '75%': { transform: 'rotate(6deg)' }
+            }
+          },
+          animation: { wiggle: 'wiggle 0.5s' }
+        }
+      }
+    };
+  </script>
+</head>
+
+<body class="font-body bg-paper text-ink dark:bg-night dark:text-paper antialiased">
+
+  <header class="sticky top-0 z-50 bg-paper dark:bg-night border-b-[3px] border-ink dark:border-paper">
+    <div class="max-w-5xl mx-auto flex items-center justify-between px-4 py-3">
+      <a href="#hero" class="font-display text-2xl font-extrabold inline-block 
+      motion-safe:hover:animate-wiggle">Papi<span class="bg-accent text-ink px-1 rounded">chulo</span>.</a>
+
+      <nav aria-label="Main navigation" class="hidden md:flex items-center gap-1">
+        <a class="px-3 py-1 rounded-full font-bold hover:bg-accent hover:text-ink" href="#video">Video</a>
+        <a class="px-3 py-1 rounded-full font-bold hover:bg-accent hover:text-ink" href="#about">About</a>
+        <a class="px-3 py-1 rounded-full font-bold hover:bg-accent hover:text-ink" href="#skills">Skills</a>
+        <a class="px-3 py-1 rounded-full font-bold hover:bg-accent hover:text-ink" href="#projects">Projects</a>
+        <a class="px-3 py-1 rounded-full font-bold hover:bg-accent hover:text-ink" href="#contact">Contact</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <button id="themeBtn" type="button" class="inline-block font-bold px-3.5 py-1 rounded-full border-2 border-ink dark:border-paper bg-white dark:bg-plum cursor-pointer" aria-label="Switch light or dark mode">🌙</button>
+        <button id="menuBtn" type="button" class="inline-block font-bold px-3.5 py-1 rounded-full border-2 border-ink dark:border-paper bg-white dark:bg-plum cursor-pointer md:hidden" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+
+    <nav id="mobileNav" aria-label="Mobile navigation" class="hidden md:hidden flex-col px-4 pb-3 font-bold">
+      <a class="py-2" href="#video">Video</a>
+      <a class="py-2" href="#about">About</a>
+      <a class="py-2" href="#skills">Skills</a>
+      <a class="py-2" href="#projects">Projects</a>
+      <a class="py-2" href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4">
+
+    
+    <section id="hero" class="py-12 md:py-20 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <p class="inline-block font-bold px-3.5 py-1 rounded-full border-2 border-ink dark:border-paper bg-white dark:bg-plum mb-4">Hi, I'm</p>
+        <h1 class="font-display font-extrabold text-5xl md:text-7xl leading-none mb-5">Frhens</h1>
+        
+        <p class="text-lg md:text-xl mb-8 opacity-70">Being lazy is fun, you find way's to make things easier.</p>
+        <div class="flex flex-wrap gap-3">
+          <a href="#projects" class="inline-block text-center font-extrabold text-ink px-6 py-2.5 rounded-full border-[3px] border-ink dark:border-paper shadow-[4px_4px_0_#14143a] dark:shadow-[4px_4px_0_#f3f6ff] cursor-pointer transition hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_#14143a] dark:hover:shadow-[6px_6px_0_#f3f6ff] active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-4 focus-visible:outline-dashed focus-visible:outline-pop focus-visible:outline-offset-2 motion-reduce:transition-none bg-accent">See my work</a>
+          <a href="#contact" class="inline-block text-center font-extrabold text-ink px-6 py-2.5 rounded-full border-[3px] border-ink dark:border-paper shadow-[4px_4px_0_#14143a] dark:shadow-[4px_4px_0_#f3f6ff] cursor-pointer transition hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_#14143a] dark:hover:shadow-[6px_6px_0_#f3f6ff] active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-4 focus-visible:outline-dashed focus-visible:outline-pop focus-visible:outline-offset-2 motion-reduce:transition-none bg-mint">Say hi</a>
+          <button id="vibeBtn" type="button" class="inline-block text-center font-extrabold text-ink px-6 py-2.5 rounded-full border-[3px] border-ink dark:border-paper shadow-[4px_4px_0_#14143a] dark:shadow-[4px_4px_0_#f3f6ff] cursor-pointer transition hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_#14143a] dark:hover:shadow-[6px_6px_0_#f3f6ff] active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-4 focus-visible:outline-dashed focus-visible:outline-pop focus-visible:outline-offset-2 motion-reduce:transition-none bg-pop">Change my vibe</button>
+        </div>
+      </div>
+
+      <div class="flex justify-center">
+        <div class="border-[3px] border-ink dark:border-paper rounded-2xl shadow-[5px_5px_0_#14143a] dark:shadow-[5px_5px_0_#f3f6ff] bg-accent p-3 rotate-3 w-64 md:w-80">
+          
+          <img src="me.jpg" alt="Professional portrait of Your Name" width="320" height="320"
+               class="w-full aspect-square object-cover rounded-xl border-[3px] border-ink bg-white">
+          <p class="font-display font-extrabold text-center mt-3 text-ink">Sup gang👋</p>
+        </div>
+      </div>
+    </section>
+
+   
+    <section id="video" class="py-12">
+      <h2 class="font-display font-extrabold text-3xl md:text-4xl mb-2">Video introduction</h2>
+      <p class="mb-6 opacity-70">30 seconds: a little intro about me.</p>
+      <div class="border-[3px] border-ink dark:border-paper rounded-2xl shadow-[5px_5px_0_#14143a] dark:shadow-[5px_5px_0_#f3f6ff] bg-white dark:bg-plum p-3 -rotate-1">
+        <video controls preload="metadata" poster="images/video-poster.jpg" class="w-full rounded-xl bg-ink" aria-label="30-second video introduction">
+          <source src="videos/intro.mp4" type="video/mp4">
+          Your browser doesn't support video. Please try another browser.
+        </video>
+      </div>
+    </section>
+
+    
+    <section id="about" class="py-12">
+      <h2 class="font-display font-extrabold text-3xl md:text-4xl mb-6">About me</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="border-[3px] border-ink dark:border-paper rounded-2xl shadow-[5px_5px_0_#14143a] dark:shadow-[5px_5px_0_#f3f6ff] bg-white dark:bg-plum p-6 md:col-span-2 space-y-3">
+          <p>I'm from Milibili Roxas city <em>I Grew up in kalibo i consider that town as my home town. i wasn't born there but i have lots of memories there growing up from grade school to senior high.</em></p>
+          <p> i Got into this cours because i Watched a lot of linus techtips video's about Pc components and how they function <em>the real story of your first time coding or fixing something.</em></p>
+          <p>What drives me: <em>To build a better enviorment one step at a time</em></p>
+        </div>
+        <div class="border-[3px] border-ink dark:border-paper rounded-2xl shadow-[5px_5px_0_#14143a] dark:shadow-[5px_5px_0_#f3f6ff] bg-pop text-ink p-6">
+          <h3 class="font-display text-xl font-extrabold mb-3">Currently into</h3>
+          <ul class="space-y-2 font-bold">
+            <li>🎧 TBH-PARTYNEXTDOOR</li>
+            <li>🎮 COUNTER-STRIKE 2</li>
+            <li>📚 Modelling</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="py-12">
+      <h2 class="font-display font-extrabold text-3xl md:text-4xl mb-6">Skills &amp; tools</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="border-[3px] border-ink dark:border-paper rounded-2xl shadow-[5px_5px_0_#14143a] dark:shadow-[5px_5px_0_#f3f6ff] bg-white dark:bg-plum p-6">
+          <h3 class="font-display text-xl font-extrabold mb-3">Design</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="inline-block font-bold px-3.5 py-1 rounded-full border-2 border-ink dark:border-paper bg-accent text-ink">Figma</span>
+            <span class="inline-block font-bold px-3.5 py-1 rounded-full border-2 border-ink dark:border-paper bg-accent text-ink">UI/UX</span>
+            <span class="inline-block font-bold px-3.5 py-1 rounded-full border-2 border-ink dark:border-paper bg-accent text-ink">Wireframing</span>
+          </div>
+        </div>
+        <div class="border-[3px] border-ink dark:border-paper rounded-2xl shadow-[5px_5px_0_#14143a] dark:shadow-[5px_5px_0_#f3f6ff] bg-white dark:bg-plum p-6">
+          <h3 class="font-display text-xl font-extrabold mb-3">Front-end</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="inline-block font-bold px-3.5 py-1 rounded-full border-2 border-ink dark:border-paper bg-mint text-ink">HTML</span>
+            <span class="inline-block font-bold px-3.5 py-1 rounded-full border-2 border-ink dark:border-paper bg-mint text-ink">Tailwind CSS</span>
+            <span class="inline-block font-bold px-3.5 py-1 rounded-full border-2 border-ink dark:border-paper bg-mint text-ink">Responsive design</span>
+          </div>
+        </div>
+        <div class="border-[3px] border-ink dark:border-paper rounded-2xl shadow-[5px_5px_0_#14143a] dark:shadow-[5px_5px_0_#f3f6ff] bg-white dark:bg-plum p-6">
+          <h3 class="font-display text-xl font-extrabold mb-3">Everyday tools</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="inline-block font-bold px-3.5 py-1 rounded-full border-2 border-ink dark:border-paper bg-pop text-ink">Git &amp; GitHub</span>
+            <span class="inline-block font-bold px-3.5 py-1 rounded-full border-2 border-ink dark:border-paper bg-pop text-ink">VS Code</span>
+            <span class="inline-block font-bold px-3.5 py-1 rounded-full border-2 border-ink dark:border-paper bg-pop text-ink">Vercel</span>
+          </div>
+        </div>
+      </div>
+      <p class="mt-4 text-sm opacity-70">Only keep the tools you actually use.</p>
+    </section>
+
+    
+    <section id="projects" class="py-12">
+      <h2 class="font-display font-extrabold text-3xl md:text-4xl mb-6">Projects</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+
+        <article class="border-[3px] border-ink dark:border-paper rounded-2xl shadow-[5px_5px_0_#14143a] dark:shadow-[5px_5px_0_#f3f6ff] bg-white dark:bg-plum overflow-hidden flex flex-col">
+          <img src="reinova-logo.png" alt="Screenshot of the Reinova student app" width="480" height="270" class="w-full aspect-video object-cover border-b-[3px] border-ink dark:border-paper">
+          <div class="p-5 flex flex-col flex-1">
+            <h3 class="font-display text-xl font-extrabold mb-2">Reinova</h3>
+            <p class="mb-2">A Smart IT Campus Support app with a student app and an admin dashboard for tracking tickets.</p>
+            <p class="text-sm mb-1"><strong>My role:</strong> RPA lead</p>
+            <p class="text-sm mb-4"><strong>Tools:</strong> Figma</p>
+            <a href="#" class="inline-block text-center font-extrabold text-ink px-6 py-2.5 rounded-full border-[3px] border-ink dark:border-paper shadow-[4px_4px_0_#14143a] dark:shadow-[4px_4px_0_#f3f6ff] cursor-pointer transition hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_#14143a] dark:hover:shadow-[6px_6px_0_#f3f6ff] active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-4 focus-visible:outline-dashed focus-visible:outline-pop focus-visible:outline-offset-2 motion-reduce:transition-none bg-accent mt-auto" target="_blank" rel="noopener">View project</a>
+          </div>
+        </article>
+
+        <article class="border-[3px] border-ink dark:border-paper rounded-2xl shadow-[5px_5px_0_#14143a] dark:shadow-[5px_5px_0_#f3f6ff] bg-white dark:bg-plum overflow-hidden flex flex-col">
+          <img src="project 2.jpg" alt="Screenshot of Project 2" width="480" height="270" class="w-full aspect-video object-cover border-b-[3px] border-ink dark:border-paper">
+          <div class="p-5 flex flex-col flex-1">
+            <h3 class="font-display text-xl font-extrabold mb-2">Project Lucario</h3>
+            <p class="mb-2">My Project bike.</p>
+            <p class="text-sm mb-1"><strong>My role:</strong> Owner and builder</p>
+            <p class="text-sm mb-4"><strong>Tools:</strong> Power tools and wrenches</p>
+            <a href="#" class="inline-block text-center font-extrabold text-ink px-6 py-2.5 rounded-full border-[3px] border-ink dark:border-paper shadow-[4px_4px_0_#14143a] dark:shadow-[4px_4px_0_#f3f6ff] cursor-pointer transition hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_#14143a] dark:hover:shadow-[6px_6px_0_#f3f6ff] active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-4 focus-visible:outline-dashed focus-visible:outline-pop focus-visible:outline-offset-2 motion-reduce:transition-none bg-mint mt-auto" target="_blank" rel="noopener">View project</a>
+          </div>
+        </article>
+
+        <article class="border-[3px] border-ink dark:border-paper rounded-2xl shadow-[5px_5px_0_#14143a] dark:shadow-[5px_5px_0_#f3f6ff] bg-white dark:bg-plum overflow-hidden flex flex-col">
+          <img src="project myself.jpg" alt="Screenshot of Project 3" width="480" height="270" class="w-full aspect-video object-cover border-b-[3px] border-ink dark:border-paper">
+          <div class="p-5 flex flex-col flex-1">
+            <h3 class="font-display text-xl font-extrabold mb-2">Project myself</h3>
+            <p class="mb-2">The journey of bulding myself(unfinished).</p>
+            <p class="text-sm mb-1"><strong>My role:</strong> Gym goer</p>
+            <p class="text-sm mb-4"><strong>Tools:</strong>barbells and Discipline</p>
+            <a href="#" class="inline-block text-center font-extrabold text-ink px-6 py-2.5 rounded-full border-[3px] border-ink dark:border-paper shadow-[4px_4px_0_#14143a] dark:shadow-[4px_4px_0_#f3f6ff] cursor-pointer transition hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_#14143a] dark:hover:shadow-[6px_6px_0_#f3f6ff] active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-4 focus-visible:outline-dashed focus-visible:outline-pop focus-visible:outline-offset-2 motion-reduce:transition-none bg-pop mt-auto" target="_blank" rel="noopener">View project</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+   
+    <section id="contact" class="py-12">
+      <div class="border-[3px] border-ink dark:border-paper rounded-2xl shadow-[5px_5px_0_#14143a] dark:shadow-[5px_5px_0_#f3f6ff] bg-accent text-ink p-8 md:p-12 text-center">
+        <h2 class="font-display font-extrabold text-3xl md:text-5xl mb-3">Let's work together</h2>
+        <p class="mb-6">Aut viam inveniam aut faciam.</p>
+        <div class="flex flex-wrap justify-center gap-3">
+          <button id="copyBtn" type="button" class="inline-block text-center font-extrabold text-ink px-6 py-2.5 rounded-full border-[3px] border-ink dark:border-paper shadow-[4px_4px_0_#14143a] dark:shadow-[4px_4px_0_#f3f6ff] cursor-pointer transition hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_#14143a] dark:hover:shadow-[6px_6px_0_#f3f6ff] active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-4 focus-visible:outline-dashed focus-visible:outline-pop focus-visible:outline-offset-2 motion-reduce:transition-none bg-white" data-email="your.email@example.com">Copy my email</button>
+          <a href="mailto:your.frenthebolante@gmail.com" class="inline-block text-center font-extrabold text-ink px-6 py-2.5 rounded-full border-[3px] border-ink dark:border-paper shadow-[4px_4px_0_#14143a] dark:shadow-[4px_4px_0_#f3f6ff] cursor-pointer transition hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_#14143a] dark:hover:shadow-[6px_6px_0_#f3f6ff] active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-4 focus-visible:outline-dashed focus-visible:outline-pop focus-visible:outline-offset-2 motion-reduce:transition-none bg-mint">Send an email</a>
+          <a href="https://github.com/bruh707" class="inline-block text-center font-extrabold text-ink px-6 py-2.5 rounded-full border-[3px] border-ink dark:border-paper shadow-[4px_4px_0_#14143a] dark:shadow-[4px_4px_0_#f3f6ff] cursor-pointer transition hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_#14143a] dark:hover:shadow-[6px_6px_0_#f3f6ff] active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-4 focus-visible:outline-dashed focus-visible:outline-pop focus-visible:outline-offset-2 motion-reduce:transition-none bg-pop" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.facebook.com/Frhensnextdo0r" class="inline-block text-center font-extrabold text-ink px-6 py-2.5 rounded-full border-[3px] border-ink dark:border-paper shadow-[4px_4px_0_#14143a] dark:shadow-[4px_4px_0_#f3f6ff] cursor-pointer transition hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_#14143a] dark:hover:shadow-[6px_6px_0_#f3f6ff] active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-4 focus-visible:outline-dashed focus-visible:outline-pop focus-visible:outline-offset-2 motion-reduce:transition-none bg-sky" target="_blank" rel="noopener">Facebook</a>
+        </div>
+        <p id="copyMsg" class="mt-4 font-bold min-h-[1.5rem]" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+  </main>
+
+  
+  <footer class="border-t-[3px] border-ink dark:border-paper mt-8">
+    <div class="max-w-5xl mx-auto px-4 py-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <p>&copy; 2026 frenthel bolante. Built by hand with HTML and Tailwind CSS.</p>
+      <a href="#hero" class="inline-block text-center font-extrabold text-ink px-6 py-2.5 rounded-full border-[3px] border-ink dark:border-paper shadow-[4px_4px_0_#14143a] dark:shadow-[4px_4px_0_#f3f6ff] cursor-pointer transition hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_#14143a] dark:hover:shadow-[6px_6px_0_#f3f6ff] active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-4 focus-visible:outline-dashed focus-visible:outline-pop focus-visible:outline-offset-2 motion-reduce:transition-none bg-accent">Back to top</a>
+    </div>
+  </footer>
+
+   <section id="exhibit" class="py-12">
+      <h2 class="font-display font-extrabold text-3xl md:text-4xl mb-2">Exhibit Visit</h2>
+      <p class="mb-4 opacity-70">My proof of attendance: the ITE 1 Exhibit Visit on December 7, 2026, checking out the 3rd year final projects.</p>
+
+      <!-- Lab route -->
+      <div class="flex flex-wrap items-center gap-2 mb-8 font-bold">
+        <span class="inline-block font-bold px-3.5 py-1 rounded-full border-2 border-ink dark:border-paper bg-accent text-ink">Lab E</span>
+        <span aria-hidden="true">→</span>
+        <span class="inline-block font-bold px-3.5 py-1 rounded-full border-2 border-ink dark:border-paper bg-mint text-ink">Lab C</span>
+        <span aria-hidden="true">→</span>
+        <span class="inline-block font-bold px-3.5 py-1 rounded-full border-2 border-ink dark:border-paper bg-pop text-ink">Lab B</span>
+      </div>
+
+      <div class="grid sm:grid-cols-3 gap-6 mb-10">
+        <figure class="border-[3px] border-ink dark:border-paper rounded-2xl shadow-[5px_5px_0_#14143a] dark:shadow-[5px_5px_0_#f3f6ff] bg-white dark:bg-plum p-3 -rotate-2 transition hover:rotate-0 motion-reduce:transition-none">
+          <img src="exhibit 1.jpg" alt="Me at the exhibit in Lab E" width="400" height="300"
+               class="w-full aspect-[4/3] object-cover rounded-xl border-[3px] border-ink dark:border-paper">
+          <figcaption class="mt-3 text-sm font-bold"><em>Photo 1: this is one picture and the game i liked.</em></figcaption>
+        </figure>
+        <figure class="border-[3px] border-ink dark:border-paper rounded-2xl shadow-[5px_5px_0_#14143a] dark:shadow-[5px_5px_0_#f3f6ff] bg-white dark:bg-plum p-3 rotate-1 transition hover:rotate-0 motion-reduce:transition-none">
+          <img src="exhibit2.jpg" alt="A 3rd year project at the exhibit in Lab C" width="400" height="300"
+               class="w-full aspect-[4/3] object-cover rounded-xl border-[3px] border-ink dark:border-paper">
+          <figcaption class="mt-3 text-sm font-bold"><em>Photo 2: lab b where they had a pushup game.</em></figcaption>
+        </figure>
+        <figure class="border-[3px] border-ink dark:border-paper rounded-2xl shadow-[5px_5px_0_#14143a] dark:shadow-[5px_5px_0_#f3f6ff] bg-white dark:bg-plum p-3 -rotate-1 transition hover:rotate-0 motion-reduce:transition-none">
+          <img src="exhibit 3.jpg" alt="My group at the exhibit in Lab B" width="400" height="300"
+               class="w-full aspect-[4/3] object-cover rounded-xl border-[3px] border-ink dark:border-paper">
+          <figcaption class="mt-3 text-sm font-bold"><em>Photo 3:My favorite team.</em></figcaption>
+        </figure>
+      </div>
+
+    
+      <div class="border-[3px] border-ink dark:border-paper rounded-2xl shadow-[5px_5px_0_#14143a] dark:shadow-[5px_5px_0_#f3f6ff] bg-white dark:bg-plum p-6 md:p-8">
+        <h3 class="font-display text-2xl font-extrabold mb-3">My exhibit story</h3>
+        <p class="mb-3"><em>When i first entered here and saw the games i thought to myself that these game looks like they have thousands line of codes behind these games and now i feel pressured to the coming years of my course haha</em></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t-[3px] border-ink dark:border-paper mt-8">
+    <div class="max-w-5xl mx-auto px-4 py-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <p>&copy; 2026 frenthel bolante. Built by hand with HTML and Tailwind CSS.</p>
+      <a href="#hero" class="inline-block text-center font-extrabold text-ink px-6 py-2.5 rounded-full border-[3px] border-ink dark:border-paper shadow-[4px_4px_0_#14143a] dark:shadow-[4px_4px_0_#f3f6ff] cursor-pointer transition hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0_#14143a] dark:hover:shadow-[6px_6px_0_#f3f6ff] active:translate-x-1 active:translate-y-1 active:shadow-none focus-visible:outline-4 focus-visible:outline-dashed focus-visible:outline-pop focus-visible:outline-offset-2 motion-reduce:transition-none bg-accent">Back to top</a>
+    </div>
+  </footer>
+
+  <script>
+
+    var menuBtn = document.getElementById('menuBtn');
+    var mobileNav = document.getElementById('mobileNav');
+    function closeMenu() {
+      mobileNav.classList.add('hidden');
+      mobileNav.classList.remove('flex');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    }
+    menuBtn.addEventListener('click', function () {
+      var opening = mobileNav.classList.contains('hidden');
+      mobileNav.classList.toggle('hidden', !opening);
+      mobileNav.classList.toggle('flex', opening);
+      menuBtn.setAttribute('aria-expanded', String(opening));
+    });
+    mobileNav.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', closeMenu); });
+
+
+    var root = document.documentElement;
+    var themeBtn = document.getElementById('themeBtn');
+    function setTheme(t) {
+      root.classList.toggle('dark', t === 'dark');
+      themeBtn.textContent = t === 'dark' ? '☀️' : '🌙';
+      try { localStorage.setItem('theme', t); } catch (e) {}
+    }
+    var saved = null;
+    try { saved = localStorage.getItem('theme'); } catch (e) {}
+    setTheme(saved || 'light');
+    themeBtn.addEventListener('click', function () {
+      setTheme(root.classList.contains('dark') ? 'light' : 'dark');
+    });
+
+
+    var vibes = ['#ffd23f', '#3ddbb0', '#ff6b9d', '#4d8bff', '#ff9f43'];
+    var v = 0;
+    document.getElementById('vibeBtn').addEventListener('click', function () {
+      v = (v + 1) % vibes.length;
+      root.style.setProperty('--accent', vibes[v]);
+    });
+
+    document.getElementById('copyBtn').addEventListener('click', function (e) {
+      var msg = document.getElementById('copyMsg');
+      navigator.clipboard.writeText(e.currentTarget.dataset.email).then(function () {
+        msg.textContent = 'Email copied!';
+      }, function () {
+        msg.textContent = 'Could not copy. Use the Send an email button instead.';
+      });
+      setTimeout(function () { msg.textContent = ''; }, 2500);
+    });
+  </script>
+</body>
+</html>
